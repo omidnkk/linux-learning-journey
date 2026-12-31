@@ -2,7 +2,7 @@
 
 This repository is where I document my Linux learning process.
 
-I'm currently studying Linux fundamentals and LPIC-1 topics using Jady's lessons.
+I'm currently studying Linux fundamentals and LPIC-1 topics using Jadi's lessons.
 
 ## What you'll find here
 
